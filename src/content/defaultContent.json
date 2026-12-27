@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "profile": {
+    "nickname": "Kael",
+    "name": "Alfonso Moreno",
+    "role": {
+      "es": "Desarrollador web y de Android",
+      "en": "Web & Android developer"
+    },
+    "tagline": {
+      "es": "Hago apps y herramientas para problemas que me topo — y de paso aprendo cómo funcionan las cosas por dentro.",
+      "en": "I build apps and tools for problems I run into — and learn how things work along the way."
+    },
+    "status": {
+      "es": "Estudiante de Ingeniería de Sistemas · Venezuela",
+      "en": "Systems Engineering student · Venezuela"
+    },
+    "location": {
+      "es": "Venezuela · UTC−4",
+      "en": "Venezuela · UTC−4"
+    },
+    "about": {
+      "es": "Soy Alfonso, aunque en internet casi siempre soy Kael. Estudio Ingeniería de Sistemas en Venezuela y construyo proyectos por mi cuenta para entender cómo se hace software de verdad: de la idea al despliegue.\n\nMe muevo sobre todo entre React, TypeScript, Cloudflare Workers y Kotlin, con Python para herramientas de escritorio. Me gusta armar el producto completo —interfaz, API, datos y los detalles— y aprender algo nuevo en cada proyecto.\n\nCuando no estoy programando, seguramente ando viendo anime o rompiendo algo en mi laptop.",
+      "en": "I'm Alfonso, though online I'm usually just Kael. I'm studying Systems Engineering in Venezuela, and I build projects on my own to learn how real software gets made: from idea to deployment.\n\nI mostly work with React, TypeScript, Cloudflare Workers and Kotlin, plus Python for desktop tools. I like putting together the whole product —interface, API, data and the small details— and learning something new with every project.\n\nWhen I'm not coding, I'm probably watching anime or breaking something on my laptop."
+    },
+    "avatarUrl": "/avatar.png",
+    "email": "alfonso.m22k@gmail.com"
+  },
+  "socials": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "KaelY22",
+      "url": "https://github.com/KaelY22",
+      "icon": "github",
+      "visible": true
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "alfonso.m22k@gmail.com",
+      "url": "mailto:alfonso.m22k@gmail.com",
+      "icon": "mail",
+      "visible": true
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@alfonso.__.m",
+      "url": "https://instagram.com/alfonso.__.m",
+      "icon": "instagram",
+      "visible": true
+    },
+    {
+      "id": "telegram",
+      "label": "Telegram",
+      "handle": "@kael_iv",
+      "url": "https://t.me/kael_iv",
+      "icon": "telegram",
+      "visible": true
+    },
+    {
+      "id": "discord",
+      "label": "Discord",
+      "handle": ".kael_iv",
+      "url": "",
+      "icon": "discord",
+      "visible": true
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "web",
+      "title": {
+        "es": "Web",
+        "en": "Web"
+      },
+      "items": ["React", "TypeScript", "Vite", "Hono", "CSS"]
+    },
+    {
+      "id": "cloud",
+      "title": {
+        "es": "Backend y nube",
+        "en": "Backend & cloud"
+      },
+      "items": ["Cloudflare Workers", "D1", "KV", "REST APIs"]
+    },
+    {
+      "id": "android",
+      "title": {
+        "es": "Android",
+        "en": "Android"
+      },
+      "items": ["Kotlin", "Jetpack Compose", "Gradle", "Shizuku"]
+    },
+    {
+      "id": "tools",
+      "title": {
+        "es": "Herramientas",
+        "en": "Tooling"
+      },
+      "items": ["Python", "Git", "Linux", "ADB", "Bash"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "mocchistream",
+      "name": "MocchiStream",
+      "year": "2026",
+      "tagline": {
+        "es": "Streaming personal de películas, series y anime con catálogo propio, cuentas y biblioteca sincronizada.",
+        "en": "Personal movie, series and anime streaming with its own catalog, accounts and a synced library."
+      },
+      "description": {
+        "es": "SPA en React y TypeScript con su propia API en Cloudflare Workers y D1: catálogo desde TMDB, favoritos, historial y playlists que se sincronizan entre dispositivos. Incluye reproductor HLS, descargas y un panel de administración.",
+        "en": "A React and TypeScript SPA backed by its own Cloudflare Workers + D1 API: TMDB catalog, favorites, history and playlists synced across devices. Includes an HLS player, downloads and an admin panel."
+      },
+      "tags": ["React", "TypeScript", "Vite", "Hono", "Cloudflare Workers", "D1"],
+      "repoUrl": "https://github.com/KaelY22/MocchiStream",
+      "demoUrl": "https://mocchi-stream.pages.dev",
+      "releaseUrl": "",
+      "image": "/projects/mocchistream.webp",
+      "visible": true,
+      "order": 1
+    },
+    {
+      "id": "cuida-a-any",
+      "name": "Cuida A Any v2",
+      "year": "2026",
+      "tagline": {
+        "es": "Una mascota virtual hecha con Phaser 3: cuida a Any, dale de comer y acompáñala en su día a día.",
+        "en": "A virtual pet built with Phaser 3: look after Any, feed her and keep her company every day."
+      },
+      "description": {
+        "es": "Reescritura completa de la primera versión: 10 escenarios que cambian entre día y noche, stats de hambre, ánimo, energía, higiene y limpieza, más de 110 comidas y guardado local. Pensada para jugar con teclado o con el tacto.",
+        "en": "A full rewrite of the first version: 10 day/night scenes, hunger, mood, energy, hygiene and cleanliness stats, 110+ foods and local saves. Made to play with a keyboard or touch controls."
+      },
+      "tags": ["Phaser 3", "TypeScript", "Vite", "CSS"],
+      "repoUrl": "https://github.com/KaelY22/cuida-a-any-v2",
+      "demoUrl": "https://cuida-a-any.pages.dev",
+      "releaseUrl": "",
+      "image": "/projects/cuida-a-any.webp",
+      "visible": true,
+      "order": 2
+    },
+    {
+      "id": "mcpe-installer",
+      "name": "MCPE Installer",
+      "year": "2026",
+      "tagline": {
+        "es": "Instalador de Minecraft Bedrock para Android: elige versión y variante, descarga e instala.",
+        "en": "An Android installer for Minecraft Bedrock: pick a version and variant, download and install."
+      },
+      "description": {
+        "es": "App en Kotlin que consulta el catálogo de versiones de MCPeLife, permite elegir entre sus nueve variantes y gestiona descargas con pausa y reanudación. Instala con Shizuku o con el instalador del sistema y guarda historial y cola en SQLite.",
+        "en": "A Kotlin app that fetches MCPeLife's version catalog, lets you pick among nine variants and manages downloads with pause and resume. Installs with Shizuku or the system installer, keeping history and queue in SQLite."
+      },
+      "tags": ["Kotlin", "Android", "Shizuku", "SQLite"],
+      "repoUrl": "https://github.com/KaelY22/mcpe-shizuku-downloader",
+      "demoUrl": "",
+      "releaseUrl": "https://github.com/KaelY22/mcpe-shizuku-downloader/releases/tag/v1.1.0",
+      "image": "/projects/mcpe-installer.webp",
+      "visible": true,
+      "order": 3
+    },
+    {
+      "id": "vault",
+      "name": "vault",
+      "year": "2026",
+      "tagline": {
+        "es": "Respaldo de emergencia de Android a PC por ADB, sin root.",
+        "en": "Emergency Android-to-PC backups over ADB, no root required."
+      },
+      "description": {
+        "es": "Herramienta de escritorio hecha en Python con CustomTkinter: respalda y restaura por categorías de forma incremental, y suma explorador de archivos, gestor de apps, terminal y logcat en una sola ventana.",
+        "en": "A Python desktop tool built with CustomTkinter: incremental category-based backup and restore, plus a file explorer, app manager, terminal and logcat in a single window."
+      },
+      "tags": ["Python", "CustomTkinter", "ADB"],
+      "repoUrl": "https://github.com/KaelY22/vault",
+      "demoUrl": "",
+      "releaseUrl": "",
+      "image": "/projects/vault.webp",
+      "visible": true,
+      "order": 4
+    },
+    {
+      "id": "kael-patches",
+      "name": "Kael Patches",
+      "year": "2026",
+      "tagline": {
+        "es": "Bundle de parches universales para Morphe, escrito en Kotlin.",
+        "en": "A universal Morphe patch bundle written in Kotlin."
+      },
+      "description": {
+        "es": "Fuente y paquete .mpp para parchear apps Android. Incluye Rename App, que cambia el nombre visible de la app, y se distribuye como repositorio listo para usar desde Morphe Manager.",
+        "en": "Source and .mpp package for patching Android apps. Includes Rename App, which changes the app's visible label, shipped as a ready-to-use repository for Morphe Manager."
+      },
+      "tags": ["Kotlin", "Gradle", "Android", "Morphe"],
+      "repoUrl": "https://github.com/KaelY22/kael-patches",
+      "demoUrl": "",
+      "releaseUrl": "https://github.com/KaelY22/kael-patches/releases/tag/1.0.0",
+      "image": "/projects/kael-patches.webp",
+      "visible": true,
+      "order": 5
+    }
+  ],
+  "seo": {
+    "title": {
+      "es": "Kael · Alfonso Moreno — Portafolio",
+      "en": "Kael · Alfonso Moreno — Portfolio"
+    },
+    "description": {
+      "es": "Portafolio de Alfonso «Kael» Moreno: aplicaciones web y Android, herramientas y proyectos hechos de principio a fin.",
+      "en": "Portfolio of Alfonso “Kael” Moreno: web and Android apps, tools and projects built end to end."
+    }
+  }
+}
