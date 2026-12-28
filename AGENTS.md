@@ -55,7 +55,7 @@ Latest prod deploy 12-27 (version `dea31420-2c29-4a5a-a76a-6bd287729810`). Custo
 
 - Complete redesign/rework delivered: full bilingual site, working `/admin`, og image, project covers, fonts, error states.
 - Local dev: `wrangler dev --port 8787` serves old `dist/` unless `npm run dev` proxies Vite; verify changes with a fresh `npm run build`.
-- Known: Cloudflare Web Analytics beacon is blocked by the strict CSP (`script-src 'self'`) — harmless console message; allow `https://static.cloudflareinsights.com` only if analytics is wanted.
+- Known: Cloudflare Web Analytics CSP allows Cloudflare Web Analytics beacon (`script-src https://static.cloudflareinsights.com`, `connect-src https://cloudflareinsights.com`), added 12-27.
 - Pending: Kael changes production password if desired; optional: captions etc. none for this project.
 
 - **Admin password (12-27)**: `Kael2212` (saved in `config/auth.md`). Regenerated 12-27: secret piped via `printf '%s'` because shell expansion corrupts the `$` in pbkdf2 hash. On password change: `node scripts/hash-password.mjs '<pw>'` then `printf '%s' "$HASH" | npx wrangler secret put ADMIN_PASSWORD_HASH`.
