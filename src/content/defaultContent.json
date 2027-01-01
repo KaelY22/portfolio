@@ -164,8 +164,8 @@
       "order": 3
     },
     {
-      "id": "vault",
-      "name": "vault",
+      "id": "kyvem-vault",
+      "name": "KYVEM Vault",
       "year": "2026",
       "tagline": {
         "es": "Respaldo de emergencia de Android a PC por ADB, sin root.",
@@ -176,7 +176,7 @@
         "en": "A Python desktop tool built with CustomTkinter: incremental category-based backup and restore, plus a file explorer, app manager, terminal and logcat in a single window."
       },
       "tags": ["Python", "CustomTkinter", "ADB"],
-      "repoUrl": "https://github.com/KaelY22/vault",
+      "repoUrl": "https://github.com/KaelY22/kyvem-vault",
       "demoUrl": "",
       "releaseUrl": "",
       "image": "/projects/vault.webp",
@@ -184,21 +184,21 @@
       "order": 4
     },
     {
-      "id": "kael-patches",
-      "name": "Kael Patches",
+      "id": "kyvem-patches",
+      "name": "KYVEM Patches",
       "year": "2026",
       "tagline": {
         "es": "Bundle de parches universales para Morphe, escrito en Kotlin.",
         "en": "A universal Morphe patch bundle written in Kotlin."
       },
       "description": {
-        "es": "Fuente y paquete .mpp para parchear apps Android. Incluye Rename App, que cambia el nombre visible de la app, y se distribuye como repositorio listo para usar desde Morphe Manager.",
-        "en": "Source and .mpp package for patching Android apps. Includes Rename App, which changes the app's visible label, shipped as a ready-to-use repository for Morphe Manager."
+        "es": "Fuente y paquete .mpp para parchear apps Android: Rename App (cambia el nombre visible), Allow Screenshots, Make App Debuggable y Allow Backup. Listo para usar desde Morphe Manager.",
+        "en": "Source and .mpp package for patching Android apps: Rename App (changes the app's visible label), Allow Screenshots, Make App Debuggable and Allow Backup. Ready to use from Morphe Manager."
       },
       "tags": ["Kotlin", "Gradle", "Android", "Morphe"],
-      "repoUrl": "https://github.com/KaelY22/kael-patches",
+      "repoUrl": "https://github.com/KaelY22/kyvem-patches",
       "demoUrl": "",
-      "releaseUrl": "https://github.com/KaelY22/kael-patches/releases/tag/1.0.0",
+      "releaseUrl": "https://github.com/KaelY22/kyvem-patches/releases/tag/1.1.0",
       "image": "/projects/kael-patches.webp",
       "visible": true,
       "order": 5

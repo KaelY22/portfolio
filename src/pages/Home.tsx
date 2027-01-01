@@ -16,7 +16,7 @@ import {
 import '../styles/site.css';
 
 const defaultContent = defaultContentRaw as SiteContent;
-const SOURCE_URL = 'https://github.com/KaelY22/portfolio';
+const SOURCE_URL = 'https://github.com/KaelY22/kyvem';
 
 function pad(value: number): string {
   return String(value).padStart(2, '0');
