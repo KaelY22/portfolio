@@ -13,6 +13,7 @@ import {
   MenuIcon,
   SocialIconView,
 } from '../components/Icons';
+import { BrandIsotype, BrandMark, BrandWordmark } from '../components/Logo';
 import '../styles/site.css';
 
 const defaultContent = defaultContentRaw as SiteContent;
@@ -176,8 +177,8 @@ export default function Home() {
       <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
         <div className="wrap header-inner">
           <a className="brand" href="#top" aria-label={`${profile.nickname} — ${profile.name}`}>
-            {profile.nickname}
-            <span className="brand-dot">.</span>
+            <BrandIsotype className="brand-badge" />
+            <BrandWordmark className="brand-word" />
           </a>
 
           <nav className="nav-desktop" aria-label="Principal">
@@ -243,8 +244,11 @@ export default function Home() {
                 {u.hero.kicker} — {year}
               </p>
               <h1 className="hero-title">
-                <span className="hero-nick">{profile.nickname}</span>
-                <span className="hero-name">{profile.name}</span>
+                <span className="sr-only">{profile.nickname},</span>
+                <BrandWordmark className="hero-wordmark" />
+                <span className="hero-name">
+                  {u.hero.byline} {profile.name}
+                </span>
               </h1>
               <p className="hero-role">{profile.role[lang]}</p>
               <p className="hero-tagline">{profile.tagline[lang]}</p>
@@ -271,7 +275,7 @@ export default function Home() {
                 </span>
                 <div className="portrait-ring" aria-hidden="true"></div>
                 <div className="portrait-frame">
-                  <img src={profile.avatarUrl} alt={`${profile.nickname} — ${profile.name}`} width={288} height={288} />
+                  <img src={profile.avatarUrl} alt={profile.name} width={288} height={288} />
                 </div>
                 <div className="portrait-chip">
                   <span className="chip-dot" aria-hidden="true"></span>
@@ -361,9 +365,15 @@ export default function Home() {
                   if (project.year) metaParts.push(project.year);
 
                   const media = project.image ? (
-                    <img src={project.image} alt={project.name} width={1200} height={750} />
+                    <img src={project.image} alt={project.name} width={1200} height={750} loading="lazy" />
                   ) : (
-                    <div className="project-media-fallback">{project.name}</div>
+                    <div className="project-media-fallback">
+                      <BrandMark className="fallback-mark" />
+                      <span className="fallback-name">
+                        {project.name}
+                        <span className="accent-dot">.</span>
+                      </span>
+                    </div>
                   );
 
                   return (
@@ -557,9 +567,9 @@ export default function Home() {
       <footer className="site-footer">
         <div className="wrap footer-inner">
           <div className="footer-brand">
-            <a className="brand" href="#top">
-              {profile.nickname}
-              <span className="brand-dot">.</span>
+            <a className="brand brand-footer" href="#top" aria-label={profile.nickname}>
+              <BrandIsotype className="brand-badge" />
+              <BrandWordmark className="brand-word" />
             </a>
             <p>
               {u.footer.built} · © {year}

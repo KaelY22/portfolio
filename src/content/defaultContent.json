@@ -1,27 +1,27 @@
 {
   "version": 1,
   "profile": {
-    "nickname": "Kael",
-    "name": "Alfonso Moreno",
+    "nickname": "KYVEM",
+    "name": "Kael",
     "role": {
-      "es": "Desarrollador web y de Android",
-      "en": "Web & Android developer"
+      "es": "Marca personal de software",
+      "en": "Personal software brand"
     },
     "tagline": {
-      "es": "Hago apps y herramientas para problemas que me topo — y de paso aprendo cómo funcionan las cosas por dentro.",
-      "en": "I build apps and tools for problems I run into — and learn how things work along the way."
+      "es": "KYVEM es el sello de todo lo que construyo: herramientas que resuelven problemas reales, hechas de principio a fin y firmadas con nombre propio.",
+      "en": "KYVEM is the stamp on everything I build: tools that solve real problems, made end to end and signed with their own name."
     },
     "status": {
-      "es": "Estudiante de Ingeniería de Sistemas · Venezuela",
-      "en": "Systems Engineering student · Venezuela"
+      "es": "Construyendo KYVEM desde Venezuela",
+      "en": "Building KYVEM from Venezuela"
     },
     "location": {
       "es": "Venezuela · UTC−4",
       "en": "Venezuela · UTC−4"
     },
     "about": {
-      "es": "Soy Alfonso, aunque en internet casi siempre soy Kael. Estudio Ingeniería de Sistemas en Venezuela y construyo proyectos por mi cuenta para entender cómo se hace software de verdad: de la idea al despliegue.\n\nMe muevo sobre todo entre React, TypeScript, Cloudflare Workers y Kotlin, con Python para herramientas de escritorio. Me gusta armar el producto completo —interfaz, API, datos y los detalles— y aprender algo nuevo en cada proyecto.\n\nCuando no estoy programando, seguramente ando viendo anime o rompiendo algo en mi laptop.",
-      "en": "I'm Alfonso, though online I'm usually just Kael. I'm studying Systems Engineering in Venezuela, and I build projects on my own to learn how real software gets made: from idea to deployment.\n\nI mostly work with React, TypeScript, Cloudflare Workers and Kotlin, plus Python for desktop tools. I like putting together the whole product —interface, API, data and the small details— and learning something new with every project.\n\nWhen I'm not coding, I'm probably watching anime or breaking something on my laptop."
+      "es": "KYVEM es mi marca personal: el sello que llevan las herramientas que hago desde Venezuela. No es una empresa ni una startup; es la manera en la que firmo lo que construyo cuando una idea pasa de ser un experimento a algo que de verdad sirve.\n\nLa línea KYVEM reúne mis propias herramientas: Morphe, para actualizar y parchear apps desde la computadora; Patches, el bundle de parches que usa; Vault, para respaldar el teléfono sin root; y Bots, para automatizar lo que uso todos los días. Aparte están los proyectos con nombre propio —MocchiStream, Cuida A Any, lector-mhwa—, que crecen por su cuenta y no necesitan apellido.\n\nTodo lo que ves aquí lo hice yo: la interfaz, la API, los datos, el logo y este sitio. Aprendo construyendo, así que si algo no existe lo hago, y si existe pero no me sirve, lo reescribo.",
+      "en": "KYVEM is my personal brand: the stamp carried by the tools I make from Venezuela. It is not a company or a startup; it is how I sign what I build once an idea goes from experiment to something that actually works.\n\nThe KYVEM line gathers the tools I build for myself: Morphe, for updating and patching apps from the computer; Patches, the patch bundle it runs; Vault, for backing up the phone without root; and Bots, to automate what I use every day. Separate from the seal sit the projects with a name of their own —MocchiStream, Cuida A Any, lector-mhwa—, which grow on their own and need no surname.\n\nEverything you see here I made myself: the interface, the API, the data, the logo and this site. I learn by building, so if something doesn't exist I make it, and if it exists but doesn't fit, I rewrite it."
     },
     "avatarUrl": "/avatar.png",
     "email": "alfonso.m22k@gmail.com"
@@ -78,20 +78,20 @@
       "items": ["React", "TypeScript", "Vite", "Hono", "CSS"]
     },
     {
-      "id": "cloud",
-      "title": {
-        "es": "Backend y nube",
-        "en": "Backend & cloud"
-      },
-      "items": ["Cloudflare Workers", "D1", "KV", "REST APIs"]
-    },
-    {
       "id": "android",
       "title": {
         "es": "Android",
         "en": "Android"
       },
-      "items": ["Kotlin", "Jetpack Compose", "Gradle", "Shizuku"]
+      "items": ["Kotlin", "Gradle", "Morphe", "ADB", "Termux"]
+    },
+    {
+      "id": "cloud",
+      "title": {
+        "es": "Nube",
+        "en": "Cloud"
+      },
+      "items": ["Cloudflare Workers", "D1", "KV", "REST APIs", "Worker Assets"]
     },
     {
       "id": "tools",
@@ -99,69 +99,49 @@
         "es": "Herramientas",
         "en": "Tooling"
       },
-      "items": ["Python", "Git", "Linux", "ADB", "Bash"]
+      "items": ["Python", "PySide6 / QML", "Git", "Linux", "Bash"]
     }
   ],
   "projects": [
     {
-      "id": "mocchistream",
-      "name": "MocchiStream",
+      "id": "kyvem-morphe",
+      "name": "KYVEM Morphe",
       "year": "2026",
       "tagline": {
-        "es": "Streaming personal de películas, series y anime con catálogo propio, cuentas y biblioteca sincronizada.",
-        "en": "Personal movie, series and anime streaming with its own catalog, accounts and a synced library."
+        "es": "CLI y app de escritorio para actualizar y parchear apps Android con Morphe.",
+        "en": "A CLI and desktop app for updating and patching Android apps with Morphe."
       },
       "description": {
-        "es": "SPA en React y TypeScript con su propia API en Cloudflare Workers y D1: catálogo desde TMDB, favoritos, historial y playlists que se sincronizan entre dispositivos. Incluye reproductor HLS, descargas y un panel de administración.",
-        "en": "A React and TypeScript SPA backed by its own Cloudflare Workers + D1 API: TMDB catalog, favorites, history and playlists synced across devices. Includes an HLS player, downloads and an admin panel."
+        "es": "Herramienta en Python con interfaz PySide6/QML, empaquetada como .deb para Linux: descarga la app, le aplica el bundle de parches que elijas y la instala en el teléfono por ADB. El mismo flujo está disponible desde la terminal, para automatizarlo desde la GUI o desde un script.",
+        "en": "A Python tool with a PySide6/QML interface, packaged as a .deb for Linux: it fetches the app, applies the patch bundle you pick and installs it on the phone over ADB. The same flow is available from the terminal, so it can be automated from the GUI or from a script."
       },
-      "tags": ["React", "TypeScript", "Vite", "Hono", "Cloudflare Workers", "D1"],
-      "repoUrl": "https://github.com/KaelY22/MocchiStream",
-      "demoUrl": "https://mocchi-stream.pages.dev",
+      "tags": ["Python", "PySide6", "QML", "Morphe", "Linux"],
+      "repoUrl": "https://github.com/KaelY22/kyvem-morphe",
+      "demoUrl": "",
       "releaseUrl": "",
-      "image": "/projects/mocchistream.webp",
+      "image": "",
       "visible": true,
       "order": 1
     },
     {
-      "id": "cuida-a-any",
-      "name": "Cuida A Any v2",
+      "id": "kyvem-patches",
+      "name": "KYVEM Patches",
       "year": "2026",
       "tagline": {
-        "es": "Una mascota virtual hecha con Phaser 3: cuida a Any, dale de comer y acompáñala en su día a día.",
-        "en": "A virtual pet built with Phaser 3: look after Any, feed her and keep her company every day."
+        "es": "Bundle de parches universales para Morphe, escrito en Kotlin y listo para instalar.",
+        "en": "A universal Morphe patch bundle written in Kotlin and ready to install."
       },
       "description": {
-        "es": "Reescritura completa de la primera versión: 10 escenarios que cambian entre día y noche, stats de hambre, ánimo, energía, higiene y limpieza, más de 110 comidas y guardado local. Pensada para jugar con teclado o con el tacto.",
-        "en": "A full rewrite of the first version: 10 day/night scenes, hunger, mood, energy, hygiene and cleanliness stats, 110+ foods and local saves. Made to play with a keyboard or touch controls."
+        "es": "Fuente en Kotlin/Gradle y paquete .mpp con cuatro parches que funcionan en cualquier app: Rename App (cambia el nombre visible), Allow Screenshots, Make App Debuggable y Allow Backup. Se instala desde Morphe Manager; la última versión publicada es la 1.1.0.",
+        "en": "Kotlin/Gradle source plus an .mpp package with four patches that work on any app: Rename App (changes the visible label), Allow Screenshots, Make App Debuggable and Allow Backup. Installs from Morphe Manager; the latest published version is 1.1.0."
       },
-      "tags": ["Phaser 3", "TypeScript", "Vite", "CSS"],
-      "repoUrl": "https://github.com/KaelY22/cuida-a-any-v2",
-      "demoUrl": "https://cuida-a-any.pages.dev",
-      "releaseUrl": "",
-      "image": "/projects/cuida-a-any.webp",
+      "tags": ["Kotlin", "Gradle", "Android", "Morphe"],
+      "repoUrl": "https://github.com/KaelY22/kyvem-patches",
+      "demoUrl": "",
+      "releaseUrl": "https://github.com/KaelY22/kyvem-patches/releases/tag/1.1.0",
+      "image": "",
       "visible": true,
       "order": 2
-    },
-    {
-      "id": "mcpe-installer",
-      "name": "MCPE Installer",
-      "year": "2026",
-      "tagline": {
-        "es": "Instalador de Minecraft Bedrock para Android: elige versión y variante, descarga e instala.",
-        "en": "An Android installer for Minecraft Bedrock: pick a version and variant, download and install."
-      },
-      "description": {
-        "es": "App en Kotlin que consulta el catálogo de versiones de MCPeLife, permite elegir entre sus nueve variantes y gestiona descargas con pausa y reanudación. Instala con Shizuku o con el instalador del sistema y guarda historial y cola en SQLite.",
-        "en": "A Kotlin app that fetches MCPeLife's version catalog, lets you pick among nine variants and manages downloads with pause and resume. Installs with Shizuku or the system installer, keeping history and queue in SQLite."
-      },
-      "tags": ["Kotlin", "Android", "Shizuku", "SQLite"],
-      "repoUrl": "https://github.com/KaelY22/mcpe-shizuku-downloader",
-      "demoUrl": "",
-      "releaseUrl": "https://github.com/KaelY22/mcpe-shizuku-downloader/releases/tag/v1.1.0",
-      "image": "/projects/mcpe-installer.webp",
-      "visible": true,
-      "order": 3
     },
     {
       "id": "kyvem-vault",
@@ -181,37 +161,97 @@
       "releaseUrl": "",
       "image": "/projects/vault.webp",
       "visible": true,
+      "order": 3
+    },
+    {
+      "id": "kyvem-bots",
+      "name": "KYVEM Bots",
+      "year": "2026",
+      "tagline": {
+        "es": "Monorepo privado con mis bots personales de WhatsApp e Instagram.",
+        "en": "A private monorepo holding my personal WhatsApp and Instagram bots."
+      },
+      "description": {
+        "es": "Dos bots que se ejecutan desde su propia carpeta: wa-bot, sobre Baileys 7, con comandos como !yt para resolver un enlace de YouTube dentro del chat; e ig-bot, con instagrapi, para atender los mensajes directos de Instagram. Cada uno se corre por separado, sin servicio ni infraestructura de por medio.",
+        "en": "Two bots that run from their own folder: wa-bot, built on Baileys 7, with commands like !yt that resolve a YouTube link right inside the chat; and ig-bot, built on instagrapi, to handle Instagram direct messages. Each one runs on its own, with no service or infrastructure behind it."
+      },
+      "tags": ["Node.js", "Baileys", "Python", "instagrapi"],
+      "repoUrl": "https://github.com/KaelY22/kyvem-bots",
+      "demoUrl": "",
+      "releaseUrl": "",
+      "image": "",
+      "visible": true,
       "order": 4
     },
     {
-      "id": "kyvem-patches",
-      "name": "KYVEM Patches",
+      "id": "mocchistream",
+      "name": "MocchiStream",
       "year": "2026",
       "tagline": {
-        "es": "Bundle de parches universales para Morphe, escrito en Kotlin.",
-        "en": "A universal Morphe patch bundle written in Kotlin."
+        "es": "Streaming personal de películas, series y anime con catálogo propio, cuentas y biblioteca sincronizada.",
+        "en": "Personal movie, series and anime streaming with its own catalog, accounts and a synced library."
       },
       "description": {
-        "es": "Fuente y paquete .mpp para parchear apps Android: Rename App (cambia el nombre visible), Allow Screenshots, Make App Debuggable y Allow Backup. Listo para usar desde Morphe Manager.",
-        "en": "Source and .mpp package for patching Android apps: Rename App (changes the app's visible label), Allow Screenshots, Make App Debuggable and Allow Backup. Ready to use from Morphe Manager."
+        "es": "SPA en React y TypeScript con su propia API en Cloudflare Workers y D1: catálogo desde TMDB, favoritos, historial y playlists que se sincronizan entre dispositivos. Incluye reproductor HLS, descargas y un panel de administración.",
+        "en": "A React and TypeScript SPA backed by its own Cloudflare Workers + D1 API: TMDB catalog, favorites, history and playlists synced across devices. Includes an HLS player, downloads and an admin panel."
       },
-      "tags": ["Kotlin", "Gradle", "Android", "Morphe"],
-      "repoUrl": "https://github.com/KaelY22/kyvem-patches",
-      "demoUrl": "",
-      "releaseUrl": "https://github.com/KaelY22/kyvem-patches/releases/tag/1.1.0",
-      "image": "/projects/kael-patches.webp",
+      "tags": ["React", "TypeScript", "Vite", "Hono", "Cloudflare Workers", "D1"],
+      "repoUrl": "https://github.com/KaelY22/MocchiStream",
+      "demoUrl": "https://mocchi-stream.pages.dev",
+      "releaseUrl": "",
+      "image": "/projects/mocchistream.webp",
       "visible": true,
       "order": 5
+    },
+    {
+      "id": "cuida-a-any",
+      "name": "Cuida A Any",
+      "year": "2026",
+      "tagline": {
+        "es": "Una mascota virtual hecha con Phaser 3: cuida a Any, dale de comer y acompáñala en su día a día.",
+        "en": "A virtual pet built with Phaser 3: look after Any, feed her and keep her company every day."
+      },
+      "description": {
+        "es": "Segunda versión del juego: 10 escenarios que cambian entre día y noche, stats de hambre, ánimo, energía, higiene y limpieza, más de 110 comidas y guardado local. Pensada para jugar con teclado o con el tacto.",
+        "en": "The second version of the game: 10 scenes that shift between day and night, hunger, mood, energy, hygiene and cleanliness stats, 110+ foods and local saves. Made to play with a keyboard or touch controls."
+      },
+      "tags": ["Phaser 3", "TypeScript", "Vite", "CSS"],
+      "repoUrl": "https://github.com/KaelY22/cuida-a-any-v2",
+      "demoUrl": "https://cuida-a-any.pages.dev",
+      "releaseUrl": "",
+      "image": "/projects/cuida-a-any.webp",
+      "visible": true,
+      "order": 6
+    },
+    {
+      "id": "lector-mhwa",
+      "name": "lector-mhwa",
+      "year": "2026",
+      "tagline": {
+        "es": "Lector para leermanhwas.com montado sobre Cloudflare Worker Assets y KV.",
+        "en": "A reader for leermanhwas.com built on Cloudflare Worker Assets and KV."
+      },
+      "description": {
+        "es": "Segunda versión del lector: sirve la interfaz directamente desde Worker Assets y guarda el estante —biblioteca, progreso de lectura y ajustes— en KV, sin servidor propio ni base de datos que mantener. Repositorio privado.",
+        "en": "The second version of the reader: it serves the interface straight from Worker Assets and keeps the shelf —library, reading progress and settings— in KV, with no server of its own and no database to maintain. Private repository."
+      },
+      "tags": ["Cloudflare Workers", "Worker Assets", "KV", "TypeScript"],
+      "repoUrl": "https://github.com/KaelY22/lector-mhwa",
+      "demoUrl": "",
+      "releaseUrl": "",
+      "image": "",
+      "visible": true,
+      "order": 7
     }
   ],
   "seo": {
     "title": {
-      "es": "Kael · Alfonso Moreno — Portafolio",
-      "en": "Kael · Alfonso Moreno — Portfolio"
+      "es": "KYVEM — marca personal de Kael",
+      "en": "KYVEM — Kael's personal brand"
     },
     "description": {
-      "es": "Portafolio de Alfonso «Kael» Moreno: aplicaciones web y Android, herramientas y proyectos hechos de principio a fin.",
-      "en": "Portfolio of Alfonso “Kael” Moreno: web and Android apps, tools and projects built end to end."
+      "es": "KYVEM es la marca personal de Kael: KYVEM Morphe, Patches, Vault y Bots, junto a proyectos con nombre propio como MocchiStream y Cuida A Any.",
+      "en": "KYVEM is Kael's personal brand: KYVEM Morphe, Patches, Vault and Bots, plus own-name projects like MocchiStream and Cuida A Any."
     }
   }
 }

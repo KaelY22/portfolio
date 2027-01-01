@@ -32,15 +32,16 @@
 
 :root {
   color-scheme: dark;
-  --bg: #0b0812;
-  --bg-soft: #110b1c;
+  --bg: #130b12;
+  --bg-soft: #150e25;
   --bg-card: #150e25;
-  --ink: #f4eefb;
-  --ink-soft: #c9badf;
+  --bg-hi: #241338;
+  --ink: #f5eff7;
+  --ink-soft: #c9b8dc;
   --muted: #9584ae;
   --accent: #c58bf2;
   --accent-strong: #dcb8fc;
-  --accent-ink: #180c26;
+  --accent-ink: #130b12;
   --line: rgba(197, 139, 242, 0.16);
   --line-strong: rgba(197, 139, 242, 0.34);
   --danger: #ff7d9c;
@@ -115,7 +116,7 @@ h4 {
 
 ::selection {
   background: var(--accent);
-  color: #160b24;
+  color: var(--accent-ink);
 }
 
 :focus-visible {

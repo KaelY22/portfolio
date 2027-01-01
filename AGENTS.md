@@ -1,7 +1,7 @@
-# portfolio
+# kyvem
 
-Kael's personal portfolio — bilingual (ES default, EN toggle) single page plus a hidden `/admin` editor.
-Live: https://kaeliv.dpdns.org (Worker `kael-portfolio`, custom domain on zone `kaeliv.dpdns.org`).
+Home of KYVEM, Kael's personal brand — bilingual (ES default, EN toggle) single page plus a hidden `/admin` editor. Not a CV: it presents the brand and its products (KYVEM Morphe / Patches / Vault / Bots) next to own-name projects (MocchiStream, Cuida A Any, lector-mhwa). Brand kit: `~/Proyectos/config/brand/`.
+Live: https://kaeliv.dpdns.org (Worker `kael-portfolio`, custom domain on zone `kaeliv.dpdns.org`). Target domain `kyvem.dpdns.org` pending (zone + route not created yet).
 
 ## Stack
 
@@ -36,10 +36,11 @@ Public page fetches `/api/content` on mount, updates `lang`, `title`, meta descr
 - `Admin.tsx`: session gate → login card → panel. Tabs Perfil / Redes / Stack / Proyectos / SEO, sticky savebar with dirty tracking (JSON compare vs baseline), `beforeunload` guard, add/remove with confirm, immutable updates. `ListField` keeps local text state for comma lists (tags, skills) and joins/splits on comma. `ApiError.field` is surfaced under the savebar as a validation hint.
 - `src/lib/api.ts`: fetch helpers with credentials, JSON error mapping.
 - `src/components/Icons.tsx`: inline SVG icons (brands + stroke UI icons).
+- `src/components/Logo.tsx`: inline brand SVGs from the kit — `BrandIsotype` (squircle badge), `BrandWordmark` (K lilac, rest `currentColor`), `BrandMark` (K/Y/V ligature). Used in header, hero, footer and the typographic fallback of projects without a cover.
 
 ## Design
 
-Palette: bg `#0b0812`, accent `#C58BF2`, text near-white. Display font Instrument Serif (normal + italic), body Instrument Sans var. Project covers `public/projects/*.webp` 1200×750; `og.png` 1200×630; `avatar.png` arch-cropped by CSS. Breakpoints: desktop editorial grid ≥900px, mobile stacked below; no horizontal overflow at 1366×625 and 390×844. Reduced motion disables reveals/transitions.
+Palette from the brand kit: ink `#130B12` bg, surface `#150E25` / surface-hi `#241338`, accent `#C58BF2`, accent-soft `#DCB8FC`, text `#F5EFF7`, muted `#9584AE`, ok `#8EF0B5`, danger `#FF7D9C`. Display font Instrument Serif (normal + italic), body Instrument Sans var. Icons `favicon.png` (64), `apple-touch-icon.png` (180) and `og.png` (1200×630, lockup on ink) generated from the kit SVG with `rsvg-convert`. Project covers `public/projects/*.webp` 1200×750: only `vault.webp`, `mocchistream.webp`, `cuida-a-any.webp` are in use (`kael-patches.webp` still shows the old "Kael Patches" name and `mcpe-installer.webp` is archived); projects with `image: ""` render a typographic plate (ligature mark + name). `avatar.png` arch-cropped by CSS. Breakpoints: desktop editorial grid ≥900px, mobile stacked below; no horizontal overflow at 1366×625 and 390×844. Reduced motion disables reveals/transitions.
 
 ## Deploy
 
@@ -50,6 +51,11 @@ npm run deploy
 ```
 
 Latest prod deploy 12-27 (version `dea31420-2c29-4a5a-a76a-6bd287729810`). Custom domain resolves to the worker; D1 remote has migration `0001_init.sql`.
+
+## STATUS 01-01
+
+- Rebranded into the KYVEM brand home: inline logo (header/hero/footer), brand palette, bilingual brand-voice content (products + own-name projects), favicon/apple-touch-icon/og regenerated from the kit, admin brand updated. Repo name `kyvem`.
+- Pending: update live content in remote D1 (still the old portfolio content) and deploy; `kyvem.dpdns.org` zone + route + 301 from `kaeliv.dpdns.org` (needs Kael's DigitalPlat login); optional new covers for KYVEM Morphe, KYVEM Patches, KYVEM Vault, KYVEM Bots and lector-mhwa.
 
 ## STATUS 12-27
 

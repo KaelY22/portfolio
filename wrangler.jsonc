@@ -19,6 +19,10 @@
   ],
   "routes": [
     {
+      "pattern": "kyvem.dpdns.org",
+      "custom_domain": true
+    },
+    {
       "pattern": "kaeliv.dpdns.org",
       "custom_domain": true
     }

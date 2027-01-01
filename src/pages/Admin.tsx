@@ -325,7 +325,7 @@ export default function Admin() {
   }, [dirty]);
 
   useEffect(() => {
-    document.title = 'Panel · Kael';
+    document.title = 'Panel · KYVEM';
   }, []);
 
   async function handleLogin(event: FormEvent<HTMLFormElement>) {
@@ -894,7 +894,7 @@ export default function Admin() {
       <div className="admin-gate">
         <div className="admin-gate-card">
           <span className="admin-brand">
-            Kael<span>.</span>
+            KYVEM<span>.</span>
           </span>
           <p className="admin-loading">Comprobando sesión…</p>
         </div>
@@ -907,11 +907,11 @@ export default function Admin() {
       <div className="admin-gate">
         <div className="admin-gate-card">
           <a className="admin-brand" href="/">
-            Kael<span>.</span>
+            KYVEM<span>.</span>
           </a>
           <p className="admin-kicker">Panel privado</p>
           <h1>Iniciar sesión</h1>
-          <p className="admin-sub">Edita el contenido público del portafolio.</p>
+          <p className="admin-sub">Edita el contenido público de KYVEM.</p>
           <form className="admin-login-form" onSubmit={handleLogin}>
             <label className="field">
               <span className="field-label">Contraseña</span>
@@ -947,7 +947,7 @@ export default function Admin() {
       <header className="admin-bar">
         <div className="admin-bar-inner">
           <a className="admin-brand" href="/">
-            Kael<span>.</span>
+            KYVEM<span>.</span>
             <small>panel</small>
           </a>
           <div className="admin-bar-actions">
